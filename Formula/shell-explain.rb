@@ -1,8 +1,8 @@
 class ShellExplain < Formula
   desc "Offline reference for shell commands: examples, options and mistakes"
   homepage "https://shell-explain.ninegene.com"
-  url "https://github.com/ninegene/shell-explain/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "6a5b29f0b3ebd78103803cfa19d99292a750a40ff8cc4158a322175c33572c06"
+  url "https://github.com/ninegene/shell-explain/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "381f0bff901273b7b4987021b17511594e8be66b321681449328e20e93cc79e6"
   revision 1
   license "MIT"
   head "https://github.com/ninegene/shell-explain.git", branch: "main"
